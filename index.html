@@ -1,0 +1,567 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<title>Rich Life · 2027 Vision Board</title>
+<style>
+  *{box-sizing:border-box}
+  html,body{margin:0}
+  body{
+    background:
+      radial-gradient(1100px 520px at 82% -12%, #2a2014 0%, rgba(42,32,20,0) 62%),
+      radial-gradient(800px 400px at 0% 100%, #1a1a12 0%, rgba(26,26,18,0) 55%),
+      #0f0d0b;
+    color:#f2ebdf;
+    font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,system-ui,sans-serif;
+    -webkit-font-smoothing:antialiased;
+    padding-bottom:90px;
+  }
+  .top{
+    position:sticky;top:0;z-index:50;
+    display:flex;align-items:center;gap:16px;flex-wrap:wrap;
+    padding:14px 26px;
+    background:rgba(15,13,11,.86);
+    backdrop-filter:blur(14px);
+    border-bottom:1px solid #251f17;
+  }
+  .brand{font-family:Georgia,"Iowan Old Style","Times New Roman",serif;font-size:19px;letter-spacing:.2px;white-space:nowrap}
+  .brand b{color:#e2b469;font-weight:600}
+  .tag{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#857a69;white-space:nowrap}
+  .tabs{
+    display:flex;gap:4px;padding:4px;border:1px solid #2a231a;border-radius:999px;
+    background:#15120e;margin-left:auto;max-width:100%;overflow:auto;
+  }
+  .tabs button{
+    background:none;border:0;color:#9d9282;font:inherit;font-size:13px;
+    padding:7px 15px;border-radius:999px;cursor:pointer;white-space:nowrap;transition:.15s;
+  }
+  .tabs button:hover{color:#f0e8da}
+  .tabs button.on{background:#e2b469;color:#191307;font-weight:600}
+  .acts{display:flex;gap:7px}
+  .acts button{
+    background:#1a1611;border:1px solid #312a1f;color:#cfc5b5;border-radius:9px;
+    padding:8px 11px;font:inherit;font-size:12.5px;cursor:pointer;transition:.15s;
+  }
+  .acts button:hover{border-color:#e2b469;color:#f6efe3}
+  .wrap{max-width:1260px;margin:0 auto;padding:26px 26px 0}
+
+  .panel{display:none}
+  .panel.on{display:block;animation:fade .25s ease}
+  @keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+
+  .hero{display:flex;justify-content:space-between;align-items:flex-start;gap:24px;flex-wrap:wrap}
+  .hname{
+    font-family:Georgia,"Iowan Old Style","Times New Roman",serif;
+    font-size:clamp(34px,5vw,52px);line-height:1.05;letter-spacing:-.6px;color:#f8f2e6;
+    outline:none;display:inline-block;min-width:3ch;padding-right:8px;border-bottom:1px dashed transparent;
+  }
+  .hname:hover,.hname:focus{border-bottom-color:#3a3126}
+  .hword{display:flex;align-items:baseline;gap:9px;margin-top:10px}
+  .hword .ow{
+    outline:none;font-family:Georgia,serif;font-size:17px;color:#e2b469;font-style:italic;
+    min-width:80px;border-bottom:1px dashed transparent;padding-right:6px;
+  }
+  .hword .ow:hover,.hword .ow:focus{border-bottom-color:#3a3126}
+  .lbl{font-size:10px;letter-spacing:.17em;text-transform:uppercase;color:#7c7262;white-space:nowrap}
+
+  .ringwrap{display:flex;align-items:center;gap:12px}
+  .ring{position:relative;width:78px;height:78px;flex:0 0 auto}
+  .ring svg{display:block;transform:rotate(-90deg);width:100%;height:100%}
+  .ring circle.trk{fill:none;stroke:#2a2218;stroke-width:5}
+  .ring circle.prg{fill:none;stroke:#e2b469;stroke-width:5;stroke-linecap:round;transition:stroke-dashoffset .45s cubic-bezier(.4,0,.2,1)}
+  .ring .pct{position:absolute;inset:0;display:grid;place-items:center;font-family:Georgia,serif;font-size:17px;color:#f0e6d4}
+  .frac{font-size:11px;color:#857a69;font-variant-numeric:tabular-nums}
+
+  .richline{
+    display:flex;gap:12px;align-items:baseline;flex-wrap:wrap;
+    border-left:2px solid #e2b469;padding:2px 0 2px 14px;margin:16px 0 28px;max-width:940px;
+  }
+  .rl{
+    outline:none;font-family:Georgia,"Iowan Old Style",serif;font-size:19px;line-height:1.45;
+    color:#e9e0d0;flex:1;min-width:220px;
+  }
+  .rl:empty::before{content:"Say what rich actually means this year…";color:#5e5546}
+
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:15px}
+  .card{
+    background:linear-gradient(180deg,#191510 0%,#141110 100%);
+    border:1px solid #292218;border-radius:16px;padding:15px 15px 11px;
+    display:flex;flex-direction:column;gap:9px;min-height:120px;
+  }
+  .card header{display:flex;align-items:center;gap:9px}
+  .ico{font-size:15px;line-height:1}
+  .clabel{
+    flex:1;outline:none;font-family:Georgia,"Iowan Old Style",serif;font-size:16.5px;
+    letter-spacing:.2px;color:#f1e8d8;border-bottom:1px solid transparent;padding:0 0 1px;
+  }
+  .clabel:hover,.clabel:focus{border-bottom-color:#33291d}
+  .scount{font-size:11px;color:#7c7262;font-variant-numeric:tabular-nums}
+
+  ul.goals{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:1px;flex:1}
+  .goal{display:flex;gap:8px;align-items:flex-start;padding:5px 5px 5px 3px;border-radius:9px;transition:background .12s}
+  .goal:hover{background:#1e1813}
+  .chk{
+    flex:0 0 auto;width:15px;height:15px;margin-top:3px;padding:0;position:relative;
+    border-radius:4px;border:1.5px solid #4b402f;background:transparent;cursor:pointer;
+  }
+  .chk:hover{border-color:#e2b469}
+  .goal.done .chk{background:#e2b469;border-color:#e2b469}
+  .goal.done .chk::after{
+    content:"";position:absolute;left:4px;top:2px;width:4px;height:8px;
+    border:solid #1a1409;border-width:0 2px 2px 0;transform:rotate(42deg);
+  }
+  .gtxt{
+    flex:1;min-width:0;outline:none;font-size:14px;line-height:1.45;color:#ddd4c5;
+    word-break:break-word;
+  }
+  .gtxt:empty::before{content:attr(data-ph);color:#5a5142}
+  .goal.done .gtxt{color:#7a7062;text-decoration:line-through;text-decoration-color:#6b5c3c}
+  .del{
+    background:none;border:0;color:#5a4f40;cursor:pointer;font-size:14px;line-height:1;
+    padding:2px 3px;opacity:0;transition:opacity .12s;
+  }
+  .goal:hover .del{opacity:1}
+  .del:hover{color:#e07979}
+  .add{
+    align-self:flex-start;background:none;border:1px dashed #392f23;color:#857a69;
+    border-radius:9px;padding:5px 10px;font:inherit;font-size:12px;cursor:pointer;transition:.15s;
+  }
+  .add:hover{border-color:#e2b469;color:#e2b469}
+
+  .foot{
+    margin:30px auto 0;max-width:1260px;padding:0 26px;
+    display:flex;gap:14px;justify-content:space-between;align-items:center;flex-wrap:wrap;
+    font-size:11.5px;color:#6d6454;
+  }
+  .foot button{background:none;border:0;color:#6d6454;font:inherit;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+  .foot button:hover{color:#e2b469}
+  .warn{color:#c98d5a}
+
+  @media (max-width:640px){
+    .top{padding:9px 13px;gap:8px}
+    .brand{font-size:15px}
+    .tag{display:none}
+    .acts{margin-left:auto}
+    .acts button{padding:6px 9px;font-size:11.5px}
+    .tabs{order:9;margin-left:0;width:100%;gap:2px}
+    .tabs button{flex:1;padding:8px 4px;font-size:12.5px}
+    .wrap{padding:16px 13px 0}
+    .hero{gap:12px}
+    .hname{font-size:31px}
+    .hword{margin-top:7px}
+    .ow{font-size:15px}
+    .ring{width:62px;height:62px}
+    .ring .pct{font-size:14px}
+    .richline{padding-left:11px;margin:13px 0 20px}
+    .rl{font-size:16px;line-height:1.42}
+    .grid{grid-template-columns:1fr;gap:11px}
+    .card{padding:13px 12px 10px;border-radius:14px}
+    .clabel{font-size:15.5px}
+    .gtxt{font-size:15px;line-height:1.42}
+    .goal{padding:7px 4px 7px 2px;gap:9px}
+    .chk{width:19px;height:19px;margin-top:1px;border-radius:5px}
+    .goal.done .chk::after{left:6px;top:3px;width:5px;height:9px}
+    .del{opacity:.55;font-size:16px;padding:2px 5px}
+    .add{padding:7px 11px;font-size:12.5px}
+    .foot{padding:0 13px;font-size:11px}
+  }
+
+  @media print{
+    @page{size:A4 landscape;margin:11mm}
+    body{background:#fff!important;color:#111!important;padding:0}
+    .top,.acts,.foot,.add,.del{display:none!important}
+    .wrap{max-width:none;padding:0}
+    .panel{display:block!important;page-break-after:always;break-after:page}
+    .panel:last-child{page-break-after:auto;break-after:auto}
+    .card{background:#fff!important;border:1px solid #d6d0c6!important;page-break-inside:avoid;overflow:visible}
+    .hname,.clabel,.gtxt,.rl,.ow,.pct,.frac,.lbl,.scount,.tag{color:#111!important;-webkit-text-fill-color:#111!important;text-decoration:none!important}
+    .hname{font-size:34px}
+    .ow,.rl{font-style:normal}
+    .richline{border-left-color:#b8862e!important}
+    .ring circle.trk{stroke:#e6e2d9!important}
+    .ring circle.prg{stroke:#b8862e!important}
+    .grid{grid-template-columns:repeat(3,1fr)}
+    .goal.done .gtxt{color:#555!important}
+  }
+</style>
+</head>
+<body>
+
+<div class="top">
+  <div class="brand">Rich <b>Life</b> · 2027</div>
+  <div class="tag" id="tag">two visions, side by side</div>
+  <div class="tabs" id="tabs"></div>
+  <div class="acts">
+    <button id="btnPrint" title="Print or save as PDF">Print / PDF</button>
+    <button id="btnCopy" title="Copy the whole board as text">Copy text</button>
+  </div>
+</div>
+
+<div class="wrap" id="stage"></div>
+
+<div class="foot">
+  <span id="savenote">Edits save in this browser automatically.</span>
+  <span style="display:flex;gap:14px;flex-wrap:wrap">
+    <button id="btnExport">save a copy (.json)</button>
+    <button id="btnImport">load a copy</button>
+    <input type="file" id="fileIn" accept=".json,application/json" style="display:none">
+    <button id="btnReset">reset to starter board</button>
+  </span>
+</div>
+
+<script>
+const KEY = "richlife.2027.v1";
+const C = 163.36; // 2*pi*26
+
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+function G(t,done){return {t:t,done:!!done};}
+
+const DEFAULTS = {
+  year: 2027,
+  tabs: [
+    {
+      id:"julia", name:"Julia", oneWord:"Artist-owner",
+      rich:"Recognition without responsibility. The work travels, I stay free, and nothing I build needs me to manage anyone.",
+      sections:[
+        {icon:"💪", label:"Body", goals:[
+          G("Toujeo 16u every morning — no missed dose, no exceptions"),
+          G("First unassisted pull-up"),
+          G("30 kg suitcase carry, one clean minute"),
+          G("3 morning strength sessions a week, machines only"),
+          G("Hands stay camera-ready: no callouses, no blisters")
+        ]},
+        {icon:"📿", label:"Craft", goals:[
+          G("All patterns converted to Miyuki 11/0, one lead-free palette"),
+          G("Kits line live in 3 EU markets"),
+          G("A month of patterns banked ahead, so posting stops depending on my mood"),
+          G("Photograph once, reuse forever — no re-shooting old work")
+        ]},
+        {icon:"💼", label:"Work, no employees", goals:[
+          G("CHF 100k/month held for 6 straight months"),
+          G("Zero employees: contractors and manufacturers only"),
+          G("One supply line I control end to end"),
+          G("Every post checked: does it inspire, or does it only display?")
+        ]},
+        {icon:"💰", label:"Money", goals:[
+          G("6 months of runway, untouched"),
+          G("Pillar 3a funded before 31 December"),
+          G("One cheque to back someone else's project"),
+          G("Say my day rate out loud without flinching")
+        ]},
+        {icon:"🧠", label:"Mind", goals:[
+          G("JLPT N3 passed in December"),
+          G("25 minutes of Japanese, 5 days a week"),
+          G("One idea a week shown to one person, not an audience — private taste practice"),
+          G("Loewe concept submitted before 15 October")
+        ]},
+        {icon:"🫂", label:"People", goals:[
+          G("Nous: one real conversation a week, no logistics"),
+          G("Jonas: one trip that has nothing to do with work"),
+          G("Mum: a fixed monthly date in Haute-Savoie"),
+          G("One friend a month, in person, no phone on the table")
+        ]},
+        {icon:"🌍", label:"Home & Roads", goals:[
+          G("Lausanne feels like home — not a hotel with better light"),
+          G("One long trip, planned 6 weeks ahead, Baqsimi packed"),
+          G("Book the flight the same week the fear shows up"),
+          G("Say no to the trips that are only escape")
+        ]}
+      ]
+    },
+    {
+      id:"friend", name:"My friend", oneWord:"",
+      rich:"",
+      sections:[
+        {icon:"💪", label:"Body", goals:[
+          G("Move 3× a week in a way I don't dread"),
+          G("One health number I actually track")
+        ]},
+        {icon:"💼", label:"Work", goals:[
+          G("One thing I stop doing this year"),
+          G("One thing I get paid properly for")
+        ]},
+        {icon:"💰", label:"Money", goals:[
+          G("A number I can say out loud, and a date for it"),
+          G("One recurring cost I cut without guilt")
+        ]},
+        {icon:"🧠", label:"Mind", goals:[
+          G("One thing I learn on purpose, not by scrolling"),
+          G("One hour a week with nothing to prove")
+        ]},
+        {icon:"🫂", label:"People", goals:[
+          G("One relationship I feed on purpose"),
+          G("One person I call when it's good news")
+        ]},
+        {icon:"🌍", label:"Play", goals:[
+          G("One trip with a date in the diary, not a maybe"),
+          G("One hobby that isn't for money or content")
+        ]}
+      ]
+    },
+    {
+      id:"us", name:"Us · 2027", oneWord:"Together",
+      rich:"One year, two visions, kept next to each other on purpose.",
+      sections:[
+        {icon:"🧭", label:"Our year", goals:[
+          G("One trip: booked in January, taken before July"),
+          G("One ritual we never cancel — and we name it here"),
+          G("One thing we build together, not for the internet"),
+          G("First Sunday of the month: open this board and say the truth")
+        ]},
+        {icon:"🗺️", label:"The trip", goals:[
+          G("Where:"),
+          G("When:"),
+          G("Who books it:"),
+          G("Booked ✔")
+        ]}
+      ]
+    }
+  ]
+};
+
+let state, active = 0, storageOK = true;
+
+try {
+  const raw = localStorage.getItem(KEY);
+  state = raw ? JSON.parse(raw) : clone(DEFAULTS);
+  if(!state.tabs || !state.tabs.length) state = clone(DEFAULTS);
+} catch(e){ state = clone(DEFAULTS); storageOK = false; }
+
+function clone(o){ return JSON.parse(JSON.stringify(o)); }
+
+function writeNow(){
+  if(!storageOK) return;
+  try{ localStorage.setItem(KEY, JSON.stringify(state)); }
+  catch(e){ storageOK = false; note("⚠️ This browser isn't saving — use Save a copy (.json) to keep your version.", true); }
+}
+let saveTimer;
+function save(){
+  if(!storageOK) return;
+  clearTimeout(saveTimer);
+  saveTimer = setTimeout(writeNow, 120);
+}
+
+function note(msg, warn){
+  const n = document.getElementById("savenote");
+  n.textContent = msg;
+  n.className = warn ? "warn" : "";
+}
+
+function makeRing(){
+  return `<div class="ringwrap">
+    <div class="ring">
+      <svg width="78" height="78" viewBox="0 0 64 64">
+        <circle class="trk" cx="32" cy="32" r="26"></circle>
+        <circle class="prg" cx="32" cy="32" r="26" stroke-dasharray="${C}" stroke-dashoffset="${C}"></circle>
+      </svg>
+      <div class="pct">0%</div>
+    </div>
+    <div class="frac">0 / 0</div>
+  </div>`;
+}
+
+function goalRow(tab, si, g){
+  const li = document.createElement("li");
+  li.className = "goal" + (g.done ? " done" : "");
+  li.innerHTML = `<button class="chk" aria-label="mark done"></button>
+    <span class="gtxt" contenteditable="true" spellcheck="false" data-ph="Write the goal…"></span>
+    <button class="del" title="remove">×</button>`;
+  const txt = li.querySelector(".gtxt");
+  txt.textContent = g.t;
+  txt.addEventListener("input", ()=>{ g.t = txt.textContent; save(); });
+  li.querySelector(".chk").addEventListener("click", ()=>{
+    g.done = !g.done;
+    li.classList.toggle("done", g.done);
+    refresh(tab); save();
+  });
+  li.querySelector(".del").addEventListener("click", ()=>{
+    const s = tab.sections[si];
+    const i = s.goals.indexOf(g);
+    if(i > -1) s.goals.splice(i, 1);
+    li.remove();
+    refresh(tab); save();
+  });
+  return li;
+}
+
+function panel(tab, i){
+  const el = document.createElement("div");
+  el.className = "panel" + (i === active ? " on" : "");
+  el.dataset.id = tab.id;
+  el.innerHTML = `
+    <div class="hero">
+      <div>
+        <span class="hname" contenteditable="true" spellcheck="false">${esc(tab.name)}</span>
+        <div class="hword"><span class="lbl">one word</span><span class="ow" contenteditable="true" spellcheck="false" data-ph="one word for the year">${esc(tab.oneWord)}</span></div>
+      </div>
+      ${makeRing()}
+    </div>
+    <div class="richline"><span class="lbl">rich, this year, means</span><span class="rl" contenteditable="true" spellcheck="false">${esc(tab.rich)}</span></div>
+    <div class="grid"></div>`;
+
+  const nameEl = el.querySelector(".hname");
+  nameEl.addEventListener("input", ()=>{
+    tab.name = nameEl.textContent.trim() || "Untitled";
+    const btn = document.querySelectorAll("#tabs button")[i];
+    if(btn) btn.textContent = tab.name;
+    save();
+  });
+  const ow = el.querySelector(".ow");
+  ow.addEventListener("input", ()=>{ tab.oneWord = ow.textContent; save(); });
+  const rl = el.querySelector(".rl");
+  rl.addEventListener("input", ()=>{ tab.rich = rl.textContent; save(); });
+
+  const grid = el.querySelector(".grid");
+  tab.sections.forEach((s, si)=>{
+    const card = document.createElement("article");
+    card.className = "card";
+    card.innerHTML = `<header>
+        <span class="ico">${esc(s.icon)}</span>
+        <span class="clabel" contenteditable="true" spellcheck="false">${esc(s.label)}</span>
+        <span class="scount"></span>
+      </header>
+      <ul class="goals"></ul>
+      <button class="add">+ goal</button>`;
+    const ul = card.querySelector(".goals");
+    s.goals.forEach(g=> ul.appendChild(goalRow(tab, si, g)));
+    card.querySelector(".add").addEventListener("click", ()=>{
+      const g = G("");
+      s.goals.push(g);
+      const row = goalRow(tab, si, g);
+      ul.appendChild(row);
+      row.querySelector(".gtxt").focus();
+      refresh(tab); save();
+    });
+    const cl = card.querySelector(".clabel");
+    cl.addEventListener("input", ()=>{ s.label = cl.textContent; save(); });
+    grid.appendChild(card);
+  });
+  return el;
+}
+
+function refresh(tab){
+  const pel = document.querySelector(`.panel[data-id="${tab.id}"]`);
+  if(!pel) return;
+  const all = tab.sections.flatMap(s=>s.goals);
+  const total = all.length;
+  const done = all.filter(g=>g.done).length;
+  const pct = total ? Math.round(done / total * 100) : 0;
+  pel.querySelector(".ring .prg").style.strokeDashoffset = C - C * pct / 100;
+  pel.querySelector(".ring .pct").textContent = total ? pct + "%" : "—";
+  pel.querySelector(".frac").textContent = done + " / " + total;
+  const cards = pel.querySelectorAll(".card");
+  tab.sections.forEach((s, i)=>{
+    if(!cards[i]) return;
+    const d = s.goals.filter(g=>g.done).length;
+    cards[i].querySelector(".scount").textContent = s.goals.length ? d + "/" + s.goals.length : "";
+  });
+}
+
+function render(){
+  const bar = document.getElementById("tabs");
+  const stage = document.getElementById("stage");
+  bar.innerHTML = "";
+  stage.innerHTML = "";
+  state.tabs.forEach((tab, i)=>{
+    const b = document.createElement("button");
+    b.textContent = tab.name || "Untitled";
+    b.className = i === active ? "on" : "";
+    b.addEventListener("click", ()=>{ active = i; render(); });
+    bar.appendChild(b);
+    stage.appendChild(panel(tab, i));
+  });
+  state.tabs.forEach(refresh);
+}
+
+function toText(){
+  let out = "";
+  state.tabs.forEach(t=>{
+    out += `# ${t.name} — ${state.year}\n`;
+    if(t.oneWord) out += `One word: ${t.oneWord}\n`;
+    if(t.rich) out += `Rich means: ${t.rich}\n\n`;
+    t.sections.forEach(s=>{
+      out += `## ${s.icon} ${s.label}\n`;
+      s.goals.forEach(g=>{ out += `- [${g.done ? "x" : " "}] ${g.t}\n`; });
+      out += "\n";
+    });
+    out += "\n";
+  });
+  return out;
+}
+
+document.getElementById("btnPrint").addEventListener("click", ()=>{ render(); window.print(); });
+
+document.getElementById("btnCopy").addEventListener("click", async ()=>{
+  const txt = toText();
+  try{
+    await navigator.clipboard.writeText(txt);
+    note("Copied the whole board as text ✔");
+  }catch(e){
+    const ta = document.createElement("textarea");
+    ta.value = txt;
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand("copy"); note("Copied the whole board as text ✔"); }
+    catch(err){ note("Couldn't reach the clipboard — use Print / PDF instead.", true); }
+    ta.remove();
+  }
+});
+
+document.getElementById("btnReset").addEventListener("click", ()=>{
+  if(!confirm("Reset all three tabs to the starter board? Your edits will be lost.")) return;
+  state = clone(DEFAULTS);
+  active = 0;
+  try{ localStorage.removeItem(KEY); }catch(e){}
+  render();
+  note("Back to the starter board.");
+});
+
+document.getElementById("btnExport").addEventListener("click", ()=>{
+  writeNow();
+  const blob = new Blob([JSON.stringify(state, null, 2)], {type:"application/json"});
+  const a = document.createElement("a");
+  const d = new Date();
+  const stamp = d.getFullYear() + "-" + String(d.getMonth()+1).padStart(2,"0") + "-" + String(d.getDate()).padStart(2,"0");
+  a.href = URL.createObjectURL(blob);
+  a.download = "rich-life-" + state.year + "-" + stamp + ".json";
+  a.click();
+  setTimeout(()=>URL.revokeObjectURL(a.href), 2000);
+  note("Saved a copy — keep it next to the board, or send it to your friend.");
+});
+
+document.getElementById("btnImport").addEventListener("click", ()=>{
+  document.getElementById("fileIn").click();
+});
+document.getElementById("fileIn").addEventListener("change", e=>{
+  const f = e.target.files && e.target.files[0];
+  if(!f) return;
+  const r = new FileReader();
+  r.onload = ()=>{
+    try{
+      const loaded = JSON.parse(r.result);
+      if(!loaded || !Array.isArray(loaded.tabs) || !loaded.tabs.length) throw new Error("bad file");
+      state = loaded;
+      active = 0;
+      writeNow();
+      render();
+      note("Loaded your saved board ✔");
+    }catch(err){
+      note("That file isn't a board copy — nothing changed.", true);
+    }
+    e.target.value = "";
+  };
+  r.readAsText(f);
+});
+
+window.addEventListener("pagehide", writeNow);
+window.addEventListener("beforeunload", writeNow);
+document.addEventListener("visibilitychange", ()=>{ if(document.visibilityState === "hidden") writeNow(); });
+
+if(!storageOK) note("⚠️ This browser isn't saving — use Save a copy (.json) to keep your version.", true);
+render();
+</script>
+</body>
+</html>
